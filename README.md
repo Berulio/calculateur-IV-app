@@ -5,7 +5,8 @@ Un calculateur d'IV pour Pokémon et fonctionnant hors-ligne, utilisable sur mob
 ## Un mot dessus
 Ceci est un calculateur d'IV supportant les générations 3 à 9 des statistiques. Les noms sont en français.
 Installable sur Android (testé sur mon téléphone et fonctionnel).
-Vous pourrez trouver l'application dans les RELEASES.
+Vous pourrez trouver l'application dans les Releses, ainsi que sur le site de nexusmods.com :
+[https://www.nexusmods.com/pokemonswordandshield/mods/16](https://www.nexusmods.com/pokemonswordandshield/mods/16)
 
 ## Aperçu de l'application
 
