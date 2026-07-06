@@ -5,7 +5,13 @@ import 'package:flutter/material.dart';
 ////////////////////////////////// CONSTANTS //////////////////////////////////
 const String dbPath = 'data';
 const String dbName = 'pkmn.db';
+const int versionMajor = 1;
+const int versionMinor = 0;
+const int versionFix = 1;
+const String version = "$versionMajor.$versionMinor.$versionFix";
 const String kofi = "https://ko-fi.com/aresberulio";
+const String kofiLogo = "assets/kofi_logo.png";
+
 
 // ----- Colors ----- //
 const Color snowWhite = Color.fromRGBO(250, 250, 255, 1.0);

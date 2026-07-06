@@ -109,7 +109,7 @@ class HelpScreen extends StatelessWidget {
                 Padding
                 (
                   padding: EdgeInsets.all(16.0),
-                  child: Text("Absentes.\nInitialement j'avais créé ce calculateur pour moi, lorsque je capturais un pokémon sauvage, et je pense que l'on ne capture pas de formes spéciales dans la nature comme ça.\nJe n'avais même pas prévu de mettre les EVs, mais puisqu'ils étaient déjà dans les formules, alors autant les mettre. Je pourrai me pencher sur l'ajout des formes spécialesdans le futur."),
+                  child: Text("Absentes.\nInitialement j'avais créé ce calculateur pour moi, lorsque je capturais un pokémon sauvage, et je pense que l'on ne capture pas de formes spéciales dans la nature comme ça.\nJe n'avais même pas prévu de mettre les EVs, mais puisqu'ils étaient déjà dans les formules, alors autant les mettre. Je pourrai me pencher sur l'ajout des formes spéciales dans le futur."),
                 ),
               ],
             ),

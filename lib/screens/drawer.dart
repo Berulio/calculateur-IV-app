@@ -31,7 +31,6 @@ class SettingsDrawer extends StatelessWidget
       (
         child: SingleChildScrollView
         (
-          // backgroundColor: Theme.of(context).brightness == Brightness.dark ? df.pitchBlack : df.darkSnow,
           child: Column
           (
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -122,9 +121,7 @@ class SettingsDrawer extends StatelessWidget
                 onTap: ()
                 {
                   Navigator.pop(context); // On ferme le menu
-                  
-                  // 2. On pousse la nouvelle page sur la pile
-                  Navigator.push
+                  Navigator.push // On pousse la nouvelle page sur la pile
                   (
                     context,
                     MaterialPageRoute
@@ -145,7 +142,7 @@ class SettingsDrawer extends StatelessWidget
                   height: 24, // On force une hauteur identique
                   child: Image.asset
                   (
-                    'assets/kofi_logo.png',
+                    df.kofiLogo,
                     fit: BoxFit.contain, // Pour que l'image rentre bien dans le cadre
                   ),
                 ),
@@ -164,7 +161,7 @@ class SettingsDrawer extends StatelessWidget
               Padding(
                 padding: const EdgeInsets.all(16.0),
                 child: Text(
-                  "Version 1.0.0",
+                  "Version ${df.version}",
                   style: TextStyle
                   (
                     color: Theme.of(context).brightness == Brightness.dark ? df.notSoWhite : df.blueDarker,
